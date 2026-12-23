@@ -97,9 +97,7 @@
           "value": "gpt-5-mini"
         },
         "builtInTools": {},
-        "options": {
-          "temperature": 0
-        }
+        "options": {}
       },
       "id": "378f8849-6f45-420e-84bf-4c78312092fb",
       "name": "OpenAI Extractor",

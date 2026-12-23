@@ -33,7 +33,7 @@ Daily Schedule (08:00)
 | Build Competitor List | The list of `{ name, url }` to check |
 | Fetch Pricing HTML | Downloads each pricing page into `html` |
 | Clean Page Text | Turns HTML into plain text to keep OpenAI costs down |
-| Extract Pricing Plans | `gpt-5-mini` at temperature 0 returns `{ competitor, plans: [{ name, price, currency, billingPeriod, features }] }` |
+| Extract Pricing Plans | `gpt-5-mini` returns `{ competitor, plans: [{ name, price, currency, billingPeriod, features }] }` |
 | Fetch Baseline Pricing | Loads the saved plans for that competitor as a JSON array |
 | Compare vs Baseline | Lists the changes. If nothing was extracted (page down, blocked), it skips that competitor instead of reporting every plan as removed |
 | Update Baseline | Replaces the saved plans with today's. Skipped when nothing was extracted |
