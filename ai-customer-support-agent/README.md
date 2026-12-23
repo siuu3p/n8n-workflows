@@ -2,6 +2,8 @@
 
 An n8n workflow that reads new support emails, looks up answers in a Notion knowledge base, drafts a reply with OpenAI, and saves it as a Gmail draft in the same thread. Risky or uncertain tickets go to Slack for a person to approve first.
 
+This is a demo.
+
 Nothing is sent to customers automatically. Every reply ends up as a Gmail **draft** that you review and send.
 
 ![The workflow on the n8n canvas](workflow.jpg)
