@@ -51,7 +51,7 @@ Errors are routed to a separate Error Alert workflow (Error Trigger to Gmail).
 3. Create a Google Sheet with this header row:
    `Time Stamp | Lead ID | Name | Email | Phone | Company | Service | Budget | Message | Priority | Status | Duplicate?`
 4. Create a Notion database with Name (title), Lead ID, Email, Phone, Company, Message (text), Service, Budget, Priority, Status (select), and Submitted (date). Connect the integration to it.
-5. Point the Sheets, Notion, and Gmail nodes at your own sheet, database, and email address.
+5. Pick your credentials in the Sheets, Notion, and Gmail nodes. Replace `YOUR_GOOGLE_SHEET_ID` (three Sheets nodes), `YOUR_NOTION_DATABASE_ID`, and `owner@example.com` with your own. For error alerts, choose your own error workflow in the workflow settings.
 6. Set the workflow timezone and publish it.
 
 Built by Dennis Dionisio.

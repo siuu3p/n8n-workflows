@@ -80,7 +80,7 @@
       ],
       "id": "f73761db-69a7-4268-8db1-900198eb1e22",
       "name": "Lead Intake Form",
-      "webhookId": "45e11680-7c7d-4d8a-adfe-483a7b386bd2"
+      "webhookId": "292950b8-23c3-4c79-af39-417056e73c5d"
     },
     {
       "parameters": {
@@ -206,17 +206,14 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU",
-          "mode": "list",
-          "cachedResultName": "Lead Log",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit?usp=drivesdk"
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "id"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
-          "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit#gid=0"
+          "cachedResultName": "Sheet1"
         },
         "filtersUI": {
           "values": [
@@ -238,30 +235,21 @@
       ],
       "id": "5e564f5e-d3d1-4b3e-b1fb-8ecfea1d92f8",
       "name": "Find Existing Email",
-      "alwaysOutputData": true,
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "DLmc1kltpMaFgGwg",
-          "name": "Google Sheets account"
-        }
-      }
+      "alwaysOutputData": true
     },
     {
       "parameters": {
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU",
-          "mode": "list",
-          "cachedResultName": "Lead Log",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit?usp=drivesdk"
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "id"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
-          "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit#gid=0"
+          "cachedResultName": "Sheet1"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -405,30 +393,21 @@
         -32
       ],
       "id": "9ddde44f-2f6f-4adc-9cd5-ed9d545a1542",
-      "name": "Log Duplicate",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "DLmc1kltpMaFgGwg",
-          "name": "Google Sheets account"
-        }
-      }
+      "name": "Log Duplicate"
     },
     {
       "parameters": {
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU",
-          "mode": "list",
-          "cachedResultName": "Lead Log",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit?usp=drivesdk"
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "id"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
-          "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vYfltlkDyFOlY_1kGAJwZwfw63ax3UrD7utWsa2FgdU/edit#gid=0"
+          "cachedResultName": "Sheet1"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -572,23 +551,15 @@
         160
       ],
       "id": "63144c07-96fb-4641-9e67-635b5b2d2fa7",
-      "name": "Log New Lead",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "DLmc1kltpMaFgGwg",
-          "name": "Google Sheets account"
-        }
-      }
+      "name": "Log New Lead"
     },
     {
       "parameters": {
         "resource": "databasePage",
         "databaseId": {
           "__rl": true,
-          "value": "41478edb-176c-80c7-bcb4-daf781fb86a8",
-          "mode": "list",
-          "cachedResultName": "Leads",
-          "cachedResultUrl": "https://app.notion.com/p/41478edb176c80c7bcb4daf781fb86a8"
+          "value": "YOUR_NOTION_DATABASE_ID",
+          "mode": "id"
         },
         "title": "={{ $('Clean Lead Data').item.json.Name }}",
         "propertiesUi": {
@@ -644,13 +615,7 @@
         160
       ],
       "id": "933b7fc2-9f91-4d1d-90ed-6f22a8b49d9a",
-      "name": "Create Notion Lead",
-      "credentials": {
-        "notionApi": {
-          "id": "LWVqH1XcvcsLSccF",
-          "name": "Notion account"
-        }
-      }
+      "name": "Create Notion Lead"
     },
     {
       "parameters": {
@@ -670,13 +635,7 @@
       ],
       "id": "129bafa0-3dd1-4108-92d4-803404e7baf9",
       "name": "Send Auto-Reply",
-      "webhookId": "60a06481-6673-468b-84fb-aa2484e30bf3",
-      "credentials": {
-        "gmailOAuth2": {
-          "id": "7FHHFxJv4xesBIM9",
-          "name": "Gmail account"
-        }
-      }
+      "webhookId": "4bf7d401-2f8b-4983-9183-d4969f763024"
     },
     {
       "parameters": {
@@ -713,7 +672,7 @@
     },
     {
       "parameters": {
-        "sendTo": "dldionisio03@gmail.com",
+        "sendTo": "owner@example.com",
         "subject": "=New HIGH lead: {{ $('Clean Lead Data').item.json.Name }}",
         "message": "=<p><b>New high-priority lead</b></p>\n<p>Name: {{ $('Clean Lead Data').item.json.Name }}<br>\nCompany: {{ $('Clean Lead Data').item.json.Company }}<br>\nEmail: {{ $('Clean Lead Data').item.json.Email }}<br>\nService: {{ $('Clean Lead Data').item.json.Service }}<br>\nBudget: {{ $('Clean Lead Data').item.json.Budget }}<br>\nMessage: {{ $('Clean Lead Data').item.json.Message }}</p>\n<p><a href=\"{{ $('Create Notion Lead').item.json.url }}\">Open in Notion</a></p>",
         "options": {
@@ -728,13 +687,7 @@
       ],
       "id": "583d186d-79a7-477c-8a77-d57cc6f4aac9",
       "name": "Alert Owner (High Priority)",
-      "webhookId": "74ce9294-8b5e-4a5a-b221-1ccccaeb4517",
-      "credentials": {
-        "gmailOAuth2": {
-          "id": "7FHHFxJv4xesBIM9",
-          "name": "Gmail account"
-        }
-      }
+      "webhookId": "46460574-a5c2-435a-a012-8aa92d5ea983"
     }
   ],
   "pinData": {},
@@ -835,7 +788,7 @@
       ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate",
@@ -843,15 +796,8 @@
     "timeSavedMode": "fixed",
     "timezone": "Asia/Manila",
     "callerPolicy": "workflowsFromSameOwner",
-    "timeSavedPerExecution": 5,
-    "errorWorkflow": "n7vlZqhO4qKXSABD"
-  },
-  "versionId": "5017480f-dd7f-4ab1-abd8-f01d2cde846f",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "cc598d27ceb13d5694e6ab9d824022ddaf2c1185af8b6c6b3beda64fa4987df6"
+    "timeSavedPerExecution": 5
   },
   "nodeGroups": [],
-  "id": "VYjY2pA33eZUDDQk",
   "tags": []
 }
