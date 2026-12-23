@@ -11,6 +11,6 @@ Repository to store my n8n workflows.
 
 ## Credits
 
-Built by [siuu3p](https://github.com/siuu3p) with AI assistance. I designed the workflows, set up the integrations, and tested them in n8n.
+Built by [siuu3p](https://github.com/siuu3p) with AI assistance. I designed the workflows. I set up and tested Lead Intake Automation and WhatsApp Lead Bot in n8n, and their pages list the cases I ran. The AI Customer Support Agent and Competitive Pricing Intelligence have not been tested yet.
 
 Contact: [LinkedIn](https://www.linkedin.com/in/dldionisio)
